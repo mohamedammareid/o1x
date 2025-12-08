@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O1X - Contact Us</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Optional: Highlight the 'Let's Talk' button if you are on the contact page */
+        .order-btn {
+            background-color: black;
+            color: white;
+            border-color: black;
+        }
+        .internal-hero {
+            height: 40vh; /* Shorter hero for contact page */
+            min-height: 300px;
+        }
+    </style>
+</head>
+
+<body>
+<header class="header">
+    <div class="logo-container">
+        <a href="index.html">
+            <img src="imgs/logo.png" alt="O1X Logo" class="logo">
+        </a>
+    </div>
+
+    <nav class="nav-links">
+        <a href="work.html" class="nav-item">Work</a>
+        <a href="services.html" class="nav-item">Services</a>
+        <a href="method.html" class="nav-item">Method</a>
+        <a href="about.html" class="nav-item">About Us</a>
+    </nav>
+
+</header>
+
+    <main id="page-content">
+
+        <section class="hero-section internal-hero">
+            <div class="hero-content">
+                <h2 class="hero-subtitle">CONTACT</h2>
+                <h1 class="hero-title">Start the Conversation</h1>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="contact-container">
+                
+                <div class="contact-info">
+                    <div class="info-block">
+                        <h3>New Business</h3>
+                        <p>Ready to engineer your future? Tell us about your project.</p>
+                        <a href="mailto:hello@o1x.com" class="contact-link">hello@o1x.com</a>
+                    </div>
+
+                    <div class="info-block">
+                        <h3>Careers</h3>
+                        <p>Join our team of architects and engineers.</p>
+                        <a href="mailto:careers@o1x.com" class="contact-link">careers@o1x.com</a>
+                    </div>
+
+                    <div class="info-block">
+                        <h3>Global</h3>
+                        <p>Remote First<br>Operating Worldwide</p>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="minimal-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" placeholder="john@company.com" required>
+                            </div>
+                        </div>
+
+<div class="form-group custom-select-container">
+    <label>Interested In</label>
+    
+    <select id="service-real" style="display: none;">
+        <option value="" disabled selected>Select a service</option>
+        <option value="automation">Intelligent Automation</option>
+        <option value="web">Web Architecture</option>
+        <option value="marketing">Organic Growth & Ads</option>
+        <option value="full">Full Digital Transformation</option>
+    </select>
+
+    <div class="custom-select-wrapper">
+        <div class="custom-select-trigger">
+            <span class="trigger-text">Select a service</span>
+            <svg class="trigger-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+        </div>
+        <div class="custom-options">
+            <div class="custom-option" data-value="automation">Intelligent Automation</div>
+            <div class="custom-option" data-value="web">Web Architecture</div>
+            <div class="custom-option" data-value="marketing">Organic Growth & Ads</div>
+            <div class="custom-option" data-value="full">Full Digital Transformation</div>
+        </div>
+    </div>
+</div>
+                        <div class="form-group">
+                            <label for="message">Project Details</label>
+                            <textarea id="message" rows="4" placeholder="Tell us about your goals, timeline, and budget..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary submit-btn">Send Inquiry</button>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content-wrapper">
+            <div class="footer-branding">
+                <img src="imgs/logo.png" alt="O1X Logo" class="footer-logo">
+            </div>
+
+            <div class="footer-links-grid">
+                <div class="footer-column">
+                    <h4 class="footer-heading hero-subtitle">O1X</h4>
+                    <a href="services.html" class="footer-link font-medium">Services</a>
+                    <a href="work.html" class="footer-link font-medium">Work</a>
+                    <a href="about.html" class="footer-link font-medium">About</a>
+                    <a href="contact.html" class="footer-link font-medium">Contact</a>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-heading hero-subtitle">SOCIAL</h4>
+                    <a href="#" class="footer-link font-medium">LinkedIn</a>
+                    <a href="#" class="footer-link font-medium">YouTube</a>
+                    <a href="#" class="footer-link font-medium">Instagram</a>
+                    <a href="#" class="footer-link font-medium">X</a>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-heading hero-subtitle">LEGAL</h4>
+                    <a href="#" class="footer-link font-medium">Terms</a>
+                    <a href="#" class="footer-link font-medium">Privacy</a>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-heading hero-subtitle">CONNECT</h4>
+                    <a href="#" class="footer-link font-medium">Get Updates</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom font-medium">
+            <p>O1X © 2025</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
