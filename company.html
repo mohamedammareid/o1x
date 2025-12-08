@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O1X - Company</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .nav-item.active {
+            opacity: 1;
+            border-bottom: 1px solid currentColor;
+        }
+        .internal-hero {
+            height: 60vh;
+            min-height: 450px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo-container">
+            <a href="index.html">
+                <img src="imgs/logo.png" alt="O1X Logo" class="logo">
+            </a>
+        </div>
+
+        <nav class="nav-links">
+            <a href="work.html" class="nav-item">Work</a>
+            <a href="services.html" class="nav-item">Services</a>
+            <a href="method.html" class="nav-item">Method</a>
+            <a href="about.html" class="nav-item active">About Us</a>
+        </nav>
+
+        <div class="header-actions">
+            <a href="contact.html" class="order-btn">LET'S TALK</a>
+        </div>
+    </header>
+
+    <main id="page-content">
+
+        <section class="hero-section internal-hero">
+            <div class="hero-content">
+                <h2 class="hero-subtitle">WHO WE ARE</h2>
+                <h1 class="hero-title">Architects of Intelligence</h1>
+                <p class="section-text" style="margin: 0 auto; max-width: 600px;">
+                    We are a collective of engineers, designers, and strategists building the digital infrastructure for the next generation of business.
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="service-grid">
+                <div class="service-text-col">
+                    <h2 class="section-title hero-subtitle" style="margin-bottom: 40px; color: #000;">The Philosophy</h2>
+                </div>
+                <div class="service-media-col" style="height: auto; background: transparent; box-shadow: none;">
+                    <p class="section-text font-medium" style="font-size: 20px; line-height: 1.6;">
+                        Technology should feel invisible. It should work so seamlessly that it becomes indistinguishable from magic. At O1X, we don't just write code or design interfaces; we engineer outcomes.
+                    </p>
+                    <p class="section-text font-medium" style="font-size: 16px; opacity: 0.7;">
+                        Founded in 2024, we saw a gap between complex AI capabilities and practical business application. Our mission is to bridge that gap, creating systems that are not only intelligent but also intuitive and beautiful.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="impact-section">
+            <div class="impact-grid">
+                <div class="impact-item">
+                    <span class="impact-number">4</span>
+                    <span class="impact-label">Global Offices</span>
+                </div>
+                <div class="impact-item">
+                    <span class="impact-number">150+</span>
+                    <span class="impact-label">Projects Delivered</span>
+                </div>
+                <div class="impact-item">
+                    <span class="impact-number">30</span>
+                    <span class="impact-label">Team Members</span>
+                </div>
+                <div class="impact-item">
+                    <span class="impact-number">$50M</span>
+                    <span class="impact-label">Client Revenue</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="work-section" style="background-color: var(--color-bg-secondary);">
+            <div class="work-container">
+                <h2 class="section-title" style="margin-bottom: 60px; text-align: center;">The Leadership</h2>
+                
+                <div class="work-grid" style="grid-template-columns: repeat(4, 1fr); gap: 30px;">
+                    <div class="work-card" style="pointer-events: none;">
+                        <div class="work-img-wrap" style="height: 350px;">
+                            <img src="imgs/automation.jpeg" alt="CEO" class="work-img">
+                        </div>
+                        <div class="work-info">
+                            <h3 style="font-size: 16px;">Alex Voser</h3>
+                            <p style="font-size: 12px; text-transform: uppercase;">Founder & CEO</p>
+                        </div>
+                    </div>
+
+                    <div class="work-card" style="pointer-events: none;">
+                        <div class="work-img-wrap" style="height: 350px;">
+                            <img src="imgs/automation.jpeg" alt="CTO" class="work-img">
+                        </div>
+                        <div class="work-info">
+                            <h3 style="font-size: 16px;">Sarah Chen</h3>
+                            <p style="font-size: 12px; text-transform: uppercase;">Head of AI</p>
+                        </div>
+                    </div>
+
+                    <div class="work-card" style="pointer-events: none;">
+                        <div class="work-img-wrap" style="height: 350px;">
+                            <img src="imgs/automation.jpeg" alt="Design Lead" class="work-img">
+                        </div>
+                        <div class="work-info">
+                            <h3 style="font-size: 16px;">Marcus Thorne</h3>
+                            <p style="font-size: 12px; text-transform: uppercase;">Design Director</p>
+                        </div>
+                    </div>
+
+                    <div class="work-card" style="pointer-events: none;">
+                        <div class="work-img-wrap" style="height: 350px;">
+                            <img src="imgs/automation.jpeg" alt="Strategy" class="work-img">
+                        </div>
+                        <div class="work-info">
+                            <h3 style="font-size: 16px;">Elena Ross</h3>
+                            <p style="font-size: 12px; text-transform: uppercase;">Strategy Lead</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="final-cta">
+            <h2 class="cta-title">Join the movement.</h2>
+            <p class="cta-text">We are always looking for exceptional talent and visionary partners.</p>
+            <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                <a href="contact.html" class="btn-primary" style="background: white; color: black;">Start a Project</a>
+                <a href="mailto:careers@o1x.com" class="btn-primary" style="background: transparent; color: white; border: 1px solid white;">View Careers</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content-wrapper">
+            <div class="footer-branding">
+                <img src="imgs/logo.png" alt="O1X Logo" class="footer-logo">
+            </div>
+
+            <div class="footer-links-grid">
+                <div class="footer-column">
+                    <h4 class="footer-heading hero-subtitle">O1X</h4>
+                    <a href="services.html" class="footer-link font-medium">Services</a>
+                    <a href="work.html" class="footer-link font-medium">Work</a>
+                    <a href="about.html" class="footer-link font-medium">About</a>
+                    <a href="contact.html" class="footer-link font-medium">Contact</a>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-heading hero-subtitle">SOCIAL</h4>
+                    <a href="#" class="footer-link font-medium">LinkedIn</a>
+                    <a href="#" class="footer-link font-medium">YouTube</a>
+                    <a href="#" class="footer-link font-medium">Instagram</a>
+                    <a href="#" class="footer-link font-medium">X</a>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-heading hero-subtitle">LEGAL</h4>
+                    <a href="#" class="footer-link font-medium">Terms</a>
+                    <a href="#" class="footer-link font-medium">Privacy</a>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-heading hero-subtitle">CONNECT</h4>
+                    <a href="#" class="footer-link font-medium">Get Updates</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom font-medium">
+            <p>O1X © 2025</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
