@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O1X - Our Method</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .nav-item.active {
+            opacity: 1;
+            border-bottom: 1px solid currentColor;
+        }
+        .internal-hero {
+            height: 50vh;
+            min-height: 400px;
+        }
+        /* Special styling for the step numbers */
+        .step-number-large {
+            font-size: 80px;
+            font-weight: 700;
+            color: rgba(0,0,0,0.05); /* Very subtle watermark style */
+            line-height: 1;
+            margin-bottom: -20px;
+            position: relative;
+            z-index: 0;
+        }
+        .step-content {
+            position: relative;
+            z-index: 1;
+        }
+    </style>
+</head>
+
+<body>
+<header class="header">
+    <div class="logo-container">
+        <a href="index.html">
+            <img src="imgs/logo.png" alt="O1X Logo" class="logo">
+        </a>
+    </div>
+
+    <nav class="nav-links">
+        <a href="work.html" class="nav-item">Work</a>
+        <a href="services.html" class="nav-item">Services</a>
+        <a href="method.html" class="nav-item">Method</a>
+        <a href="about.html" class="nav-item">About Us</a>
+    </nav>
+
+    <div class="header-actions">
+        <a href="contact.html" class="order-btn">LET'S TALK</a>
+    </div>
+</header>
+
+    <main id="page-content">
+
+        <section class="hero-section internal-hero">
+            <div class="hero-content">
+                <h2 class="hero-subtitle">THE PROCESS</h2>
+                <h1 class="hero-title">From Chaos to Clarity</h1>
+                <p class="section-text" style="margin: 0 auto; max-width: 600px;">
+                    We don't guess. We follow a rigorous, battle-tested framework to engineer digital transformation. Here is how we build your future.
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="service-grid">
+                <div class="service-text-col">
+                    <div class="step-number-large">01</div>
+                    <div class="step-content">
+                        <h2 class="section-title hero-subtitle">Audit & Discovery</h2>
+                        <p class="section-text font-medium">Before writing a single line of code, we diagnose the patient. We conduct a deep-dive audit of your current digital infrastructure, operational bottlenecks, and market positioning.</p>
+                        <p class="section-text font-medium">We identify where you are bleeding revenue and where automation can have the highest impact.</p>
+                    </div>
+                </div>
+                <div class="service-media-col">
+                    <img src="imgs/data.jpg" alt="Audit Process" class="service-img">
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="service-grid">
+                <div class="service-text-col">
+                    <div class="step-number-large">02</div>
+                    <div class="step-content">
+                        <h2 class="section-title hero-subtitle">Strategic Architecture</h2>
+                        <p class="section-text font-medium">We design the blueprint. This isn't just a sitemap; it's a comprehensive digital roadmap. We map out the AI agents, the web architecture, and the user journeys.</p>
+                        <p class="section-text font-medium">You receive a clear visualization of how your new ecosystem will function, ensuring our vision aligns perfectly with your business goals.</p>
+                    </div>
+                </div>
+                <div class="service-media-col">
+                    <img src="imgs/design.jpg" alt="Architecture Blueprint" class="service-img">
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="service-grid">
+                <div class="service-text-col">
+                    <div class="step-number-large">03</div>
+                    <div class="step-content">
+                        <h2 class="section-title hero-subtitle">Build & Automate</h2>
+                        <p class="section-text font-medium">Execution mode. Our engineers build your custom websites using high-performance frameworks while our AI specialists deploy N8N workflows and Python scripts.</p>
+                        <p class="section-text font-medium">We replace manual grunt work with intelligent, automated systems that run 24/7 without fatigue.</p>
+                    </div>
+                </div>
+                <div class="service-media-col">
+                    <img src="imgs/automation.jpeg" alt="Development" class="service-img">
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="service-grid">
+                <div class="service-text-col">
+                    <div class="step-number-large">04</div>
+                    <div class="step-content">
+                        <h2 class="section-title hero-subtitle">Optimize & Scale</h2>
+                        <p class="section-text font-medium">Launch day is just the beginning. We switch to growth mode, using real-time data analytics to refine your SEO, optimize ad spend, and tweak AI agent performance.</p>
+                        <p class="section-text font-medium">We continuously A/B test and iterate, ensuring your ROI compounds month over month.</p>
+                    </div>
+                </div>
+                <div class="service-media-col">
+                    <img src="imgs/media.jpg" alt="Scaling Growth" class="service-img">
+                </div>
+            </div>
+        </section>
+
+        <section class="final-cta">
+            <h2 class="cta-title">Ready to start the process?</h2>
+            <p class="cta-text">Let's audit your business and find your hidden growth levers.</p>
+            <a href="contact.html" class="btn-primary" style="background: white; color: black;">Book Strategy Call</a>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content-wrapper">
+            <div class="footer-branding">
+                <img src="imgs/logo.png" alt="O1X Logo" class="footer-logo">
+            </div>
+
+            <div class="footer-links-grid">
+                <div class="footer-column">
+                    <h4 class="footer-heading hero-subtitle">O1X</h4>
+                    <a href="services.html" class="footer-link font-medium">Services</a>
+                    <a href="work.html" class="footer-link font-medium">Work</a>
+                    <a href="about.html" class="footer-link font-medium">About</a>
+                    <a href="contact.html" class="footer-link font-medium">Contact</a>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-heading hero-subtitle">SOCIAL</h4>
+                    <a href="#" class="footer-link font-medium">LinkedIn</a>
+                    <a href="#" class="footer-link font-medium">YouTube</a>
+                    <a href="#" class="footer-link font-medium">Instagram</a>
+                    <a href="#" class="footer-link font-medium">X</a>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-heading hero-subtitle">LEGAL</h4>
+                    <a href="#" class="footer-link font-medium">Terms</a>
+                    <a href="#" class="footer-link font-medium">Privacy</a>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-heading hero-subtitle">CONNECT</h4>
+                    <a href="#" class="footer-link font-medium">Get Updates</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom font-medium">
+            <p>O1X © 2025</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
